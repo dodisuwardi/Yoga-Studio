@@ -392,7 +392,7 @@ class RowAdapter(private val ctx: Context) : BaseAdapter() {
                 addView(sub)
             }
             addView(left, lp(0, WRAP, 1f))
-            addView(right, lp(WRAP, WRAP).apply { leftMargin = ctx.dp(8) })
+            addView(this@Holder,right, lp(WRAP, WRAP).apply { leftMargin = ctx.dp(8) })
             tag = this@Holder
         }
     }
